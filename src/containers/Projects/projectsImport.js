@@ -5,15 +5,17 @@ import ExtractionShooter from "../../pages/ProjectsPages/ExtractionShooter/Extra
 import InteractiveCV from "../../pages/ProjectsPages/InteractiveCV/InteractiveCV";
 import OtherProjects from "../../pages/ProjectsPages/Others/OtherProjectsPage";
 import TLOUPage from "../../pages/ProjectsPages/TLOU/TLOUPage";
+import LDSP from "../../pages/ProjectsPages/LevelDesignSP/LDSPPage";
 
 const projectsPages = {
     1: TBA,
-    2: CastleFlipper,
-    3: TankSquad,
+    2: TankSquad,
+    3: CastleFlipper,
     4: TLOUPage,
-    5: ExtractionShooter,
-    6: InteractiveCV,
-    7: OtherProjects,
+    5: LDSP,
+    6: ExtractionShooter,
+    7: InteractiveCV,
+    8: OtherProjects,
 };
 
 export default projectsPages;
