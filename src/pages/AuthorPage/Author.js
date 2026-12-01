@@ -8,9 +8,9 @@ function Author() {
     return (
         <>
             <Navbar />
-            <Experience />
-            <SkillsList />
             <Projects />
+            <SkillsList />
+            <Experience />
             <Footer />
         </>
     );
